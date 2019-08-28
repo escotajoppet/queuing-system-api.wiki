@@ -1,7 +1,5 @@
 # SwaggerHub API Documentation
 
----
-
 * [Administrators Endpoints](https://app.swaggerhub.com/apis/escotajoppet/QueuingSystem_Admins/1.0)
 
 * [Functions Endpoints](https://app.swaggerhub.com/apis/escotajoppet/QueuingSystem_Functions/1.0)
