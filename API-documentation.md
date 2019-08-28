@@ -1,7 +1,7 @@
 # SwaggerHub API Documentation
 
 * [Administrators Endpoints](https://app.swaggerhub.com/apis/escotajoppet/QueuingSystem_Admins/1.0)
-This URL consists of all endpoints regarding `admin` activities
+This URL consists of all endpoints related to `admin` activities
 
 * [Functions Endpoints](https://app.swaggerhub.com/apis/escotajoppet/QueuingSystem_Functions/1.0)
 This URL consists of all endpoints related to `function` entity
